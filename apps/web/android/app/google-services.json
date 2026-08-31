@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "591332015031",
+    "project_id": "campus-shoppers",
+    "storage_bucket": "campus-shoppers.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591332015031:android:4ee3546a5eeaf305bec632",
+        "android_client_info": {
+          "package_name": "com.campusshoppers.mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "591332015031-c8qt7eck2f2bjhstvt83ud4be4ig4tbe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQcQXTKKH-z6kdyFY8yw5TTrMH62EdOpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "591332015031-c8qt7eck2f2bjhstvt83ud4be4ig4tbe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

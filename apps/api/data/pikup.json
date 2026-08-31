@@ -1,0 +1,197 @@
+{
+  "users": [
+    {
+      "id": 312625471,
+      "firebase_uid": "sy62aC61JhNcu6JJY2DnxdlvG9C3",
+      "name": "Okello Emmanuel Odongo",
+      "email": "okello.emmanuel.odongo01@gmail.com",
+      "role": "user",
+      "phone": null,
+      "created_at": "2026-08-17T12:21:38.215Z",
+      "updated_at": "2026-08-17T12:21:38.215Z"
+    },
+    {
+      "id": 151071556,
+      "firebase_uid": "zNNlKKfIfPgIfBmk4kbBBoOfQPk1",
+      "name": "China Town",
+      "email": "chinatown@gmail.com",
+      "role": "seller",
+      "phone": "0756295788",
+      "created_at": "2026-08-17T12:24:07.168Z",
+      "updated_at": "2026-08-17T14:20:48.812Z"
+    }
+  ],
+  "shops": [],
+  "orders": [
+    {
+      "id": 1786969321428,
+      "user_id": 312625471,
+      "shop_id": 2,
+      "shop_name": "China Town's Shop",
+      "seller_ids": [
+        3
+      ],
+      "total_amount": 125000,
+      "product_total": 125000,
+      "transport_fee": 0,
+      "delivery_fee_amount": 15000,
+      "delivery_fee_status": "paid",
+      "admin_commission": 12500,
+      "seller_amount": 112500,
+      "delivery_address": "Mutungo12, kampala",
+      "delivery_area": "kampala",
+      "delivery_notes": null,
+      "delivery_latitude": null,
+      "delivery_longitude": null,
+      "phone": "0762910601",
+      "customer_name": "Okello Emmanuel Odongo",
+      "payment_method": "iotec_pay",
+      "payment_status": "paid",
+      "payment_transaction_id": "MOCK_1786969318370",
+      "order_tracking_id": "ORD_312625471_1786969315411",
+      "delivery_tracking_id": "1786969321428-delivery",
+      "order_status": "delivered",
+      "source": "web",
+      "created_at": "2026-08-17T12:22:01.430Z",
+      "updated_at": "2026-08-17T12:58:16.672Z",
+      "seller_settled_at": "2026-08-17T13:10:00.000Z",
+      "courier_name": "yy",
+      "courier_phone": "123",
+      "delivery_fee_settled_at": "2026-08-17T13:10:01.000Z",
+      "payout_user_id": 151071556
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1001,
+      "order_id": 1786969321428,
+      "product_id": "a0cda79e-bf60-4889-970c-ec5cfa32840b",
+      "product_name": "tot bag",
+      "product_image": "https://res.cloudinary.com/dgy7osu7d/image/upload/v1786516638/pikup/products/2/ec2mxewjw5gwiwdiqeij.jpg",
+      "shop_id": 2,
+      "shop_name": "China Town's Shop",
+      "quantity": 1,
+      "price": 35000
+    },
+    {
+      "id": 1002,
+      "order_id": 1786969321428,
+      "product_id": "40343bc8-d64c-4a76-b043-71c3ed40be94",
+      "product_name": "Berries weekend",
+      "product_image": "https://res.cloudinary.com/dgy7osu7d/image/upload/v1786516725/pikup/products/2/ixgicfld6fmhasex645k.jpg",
+      "shop_id": 2,
+      "shop_name": "China Town's Shop",
+      "quantity": 1,
+      "price": 90000
+    }
+  ],
+  "wallets": [
+    {
+      "user_id": 151071556,
+      "balance": 127500,
+      "total_earned": 127500,
+      "total_withdrawn": 0
+    },
+    {
+      "user_id": 312625471,
+      "balance": 0,
+      "total_earned": 0,
+      "total_withdrawn": 0
+    }
+  ],
+  "wallet_transactions": [
+    {
+      "id": 1003,
+      "user_id": 151071556,
+      "order_id": 1786969321428,
+      "type": "product_sale",
+      "amount": 112500,
+      "status": "completed",
+      "reference": "sale-1786969321428",
+      "created_at": "2026-08-17T13:10:00.000Z"
+    },
+    {
+      "id": 1004,
+      "user_id": 151071556,
+      "order_id": 1786969321428,
+      "type": "delivery_fee",
+      "amount": 15000,
+      "status": "completed",
+      "reference": "delivery-1786969321428",
+      "created_at": "2026-08-17T13:10:01.000Z"
+    }
+  ],
+  "iotec_payments": [
+    {
+      "id": 1001,
+      "tracking_id": "ORD_312625471_1786969315411",
+      "payment_kind": "product",
+      "order_id": null,
+      "user_id": 312625471,
+      "amount": 125000,
+      "customer_phone": "0111777777",
+      "customer_name": "Okello Emmanuel Odongo",
+      "status": "success",
+      "created_at": "2026-08-17T12:21:58.369Z",
+      "updated_at": "2026-08-17T12:22:00.876Z",
+      "transaction_id": "MOCK_1786969318370",
+      "iotec_status": "Success",
+      "payer": "0111777777"
+    },
+    {
+      "id": 1002,
+      "tracking_id": "1786969321428-delivery",
+      "payment_kind": "delivery",
+      "order_id": 1786969321428,
+      "user_id": 312625471,
+      "amount": 15000,
+      "customer_phone": "0111777777",
+      "customer_name": "Okello Emmanuel Odongo",
+      "status": "success",
+      "created_at": "2026-08-17T12:53:22.583Z",
+      "updated_at": "2026-08-17T12:53:25.093Z",
+      "transaction_id": "MOCK_1786971202587",
+      "iotec_status": "Success",
+      "payer": "0111777777"
+    },
+    {
+      "id": 1003,
+      "tracking_id": "ORD_2_1786976225189",
+      "payment_kind": "product",
+      "order_id": null,
+      "user_id": 312625471,
+      "amount": 90000,
+      "customer_phone": "0111777777",
+      "customer_name": "Okello Emmanuel Odongo",
+      "status": "success",
+      "created_at": "2026-08-17T14:17:08.394Z",
+      "updated_at": "2026-08-17T14:17:10.898Z",
+      "transaction_id": "MOCK_1786976228395",
+      "iotec_status": "Success",
+      "payer": "0111777777"
+    },
+    {
+      "id": 1004,
+      "tracking_id": "ORD_2_1786976307553",
+      "payment_kind": "product",
+      "order_id": null,
+      "user_id": 312625471,
+      "amount": 90000,
+      "customer_phone": "0111777777",
+      "customer_name": "Okello Emmanuel Odongo",
+      "status": "success",
+      "created_at": "2026-08-17T14:18:33.806Z",
+      "updated_at": "2026-08-17T14:18:36.309Z",
+      "transaction_id": "MOCK_1786976313806",
+      "iotec_status": "Success",
+      "payer": "0111777777"
+    }
+  ],
+  "withdrawals": [],
+  "app_settings": [],
+  "_seq": {
+    "iotec_payments": 1004,
+    "order_items": 1002,
+    "wallet_transactions": 1002
+  }
+}

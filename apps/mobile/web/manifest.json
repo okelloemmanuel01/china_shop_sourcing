@@ -1,0 +1,35 @@
+{
+    "name": "China Shop Sourcing",
+    "short_name": "China Shop",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0A3058",
+    "theme_color": "#0A3058",
+    "description": "China Shop Sourcing - Global Procurement Solutions",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

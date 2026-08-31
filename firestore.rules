@@ -1,0 +1,41 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      function isAdminUser() {
+        return request.auth != null &&
+          exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+          get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+      }
+      allow read: if request.auth != null && (
+        request.auth.uid == userId || isAdminUser()
+      );
+      allow write: if request.auth != null && (
+        request.auth.uid == userId || isAdminUser()
+      );
+    }
+    match /rides/{rideId} {
+      allow read, write: if request.auth != null && (
+        resource == null ||
+        request.auth.token.id == resource.data.client_id ||
+        request.auth.token.id == resource.data.driver_id
+      );
+    }
+    // Catalog is public so guests can see products. Writes still need an account.
+    match /products/{document=**} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /shops/{document=**} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /categories/{document=**} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    match /{document=**} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}

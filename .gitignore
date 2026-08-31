@@ -31,6 +31,7 @@ migrate_working_dir/
 .pub-cache/
 .pub/
 /build/
+**/build/
 /coverage/
 
 # Symbolication related
@@ -43,3 +44,24 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local secrets / sandbox keys
+.env
+.env.*
+!.env.sandbox.example
+!.env*.example
+
+# Node / Next.js
+node_modules/
+apps/web/.next/
+apps/web/.next-prod/
+apps/web/out/
+apps/web/.env.local
+dist/
+.vercel/
+npm-debug.log*
+
+# Android / Capacitor build output
+apps/web/android/app/build/
+apps/web/android/build/
+apps/mobile/android/build/

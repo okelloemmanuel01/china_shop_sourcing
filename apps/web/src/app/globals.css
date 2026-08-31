@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #e53935;
+  --accent-hover: #c62828;
+  --brand-orange: #e06020;
+  --bg: #fafafa;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  touch-action: manipulation;
+}
+
+body {
+  background: var(--bg);
+  color: #1a1a1a;
+}
+
+/* 16px inputs stop iOS from auto-zooming on focus; pinch-zoom still works. */
+@media (max-width: 768px) {
+  input,
+  select,
+  textarea,
+  .input {
+    font-size: 16px !important;
+  }
+}
+
+.btn-primary {
+  @apply rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-accent-hover;
+}
+
+.btn-flash {
+  @apply rounded-md bg-[#FFD600] px-4 py-2 text-sm font-bold text-black transition hover:bg-yellow-400;
+}
+
+.input {
+  @apply w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm outline-none focus:border-accent;
+}
+
+.card {
+  @apply rounded-xl bg-white shadow-card;
+}
+
+@keyframes shoppia-logo-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.92;
+  }
+}
+
+@keyframes shoppia-ring-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.pikup-loader-logo,
+.shoppia-loader-logo {
+  animation: shoppia-logo-pulse 1.4s ease-in-out infinite;
+}
+
+.pikup-loader-ring,
+.shoppia-loader-ring {
+  border: 2px solid transparent;
+  border-top-color: #1a1a1a;
+  border-right-color: #e53935;
+  animation: shoppia-ring-spin 0.9s linear infinite;
+}
+
+.shoppia-boot-bar {
+  height: 3px;
+  width: 8.5rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.shoppia-boot-bar-light {
+  background: #ececec;
+}
+
+.shoppia-boot-bar > span {
+  display: block;
+  height: 100%;
+  width: 42%;
+  border-radius: inherit;
+  background: #ffffff;
+  animation: shoppia-boot-slide 1.05s ease-in-out infinite;
+}
+
+.shoppia-boot-bar-light > span {
+  background: #e53935;
+}
+
+@keyframes shoppia-boot-slide {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(280%);
+  }
+}
+
+.shoppia-boot-skip {
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  animation: shoppia-boot-skip-in 0.35s ease 0.9s both;
+}
+
+@keyframes shoppia-boot-skip-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
